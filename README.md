@@ -86,15 +86,6 @@ I'm a **Senior SDET & QA Automation Engineer** with over **18+ years** of experi
   <a href="https://www.linkedin.com/in/naveena-konduru" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.youtube.com/@kveenaram" target="_blank">
-    <img src="https://img.shields.io/youtube/channel/subscribers/UCkveenaram?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000&color=FF0000&label=YouTube" alt="YouTube" />
-  </a>
-  <a href="https://medium.com/@kveenaram" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://www.instagram.com/kveenaram" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
 </p>
 
 ---
@@ -132,8 +123,6 @@ I'm always excited to collaborate on **AI-driven testing**, **quality engineerin
 <p align="left">
   <a href="https://www.linkedin.com/in/naveena-konduru"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" /></a>
   <a href="https://github.com/kveenaram"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github" /></a>
-  <a href="https://medium.com/@kveenaram"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=flat-square&logo=medium" /></a>
-  <a href="https://www.youtube.com/@kveenaram"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube" /></a>
 </p>
 
 ---
